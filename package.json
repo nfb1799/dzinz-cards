@@ -1,0 +1,26 @@
+{
+  "name": "dzinz-cards",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "homepage": "https://nfb1799.github.io/dzinz-cards",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "icons": "node scripts/generate-icons.mjs",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
+  },
+  "dependencies": {
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "tesseract.js": "^7.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.0.1",
+    "gh-pages": "^6.3.0",
+    "vite": "^8.0.12",
+    "vite-plugin-pwa": "^1.0.3"
+  }
+}
